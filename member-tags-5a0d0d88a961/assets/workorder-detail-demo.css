@@ -81,3 +81,8 @@
 .woD-demo .woD-remark-input{position:relative;flex:1;min-width:0;padding-bottom:20px;border:1px solid var(--woD-line);border-radius:4px;background:var(--woD-soft)}
 .woD-demo .woD-remark-input textarea{display:block;width:100%;min-height:52px;padding:7px 10px;border:0;resize:none;background:transparent;color:var(--woD-muted);font:inherit;font-size:14px;line-height:22px;-webkit-text-fill-color:var(--woD-muted);opacity:1}
 .woD-demo .woD-counter{position:absolute;right:8px;bottom:3px;font-size:12px;color:var(--woD-muted)}
+
+.woD-tabs{display:flex;gap:4px;border-bottom:1px solid var(--line,#e5e7eb);margin-bottom:10px;flex-wrap:wrap}
+.woD-tab{border:0;background:none;padding:6px 12px;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;font-size:13px;white-space:nowrap}
+.woD-tab.is-active{color:var(--pri,#18a058);border-bottom-color:var(--pri,#18a058);font-weight:600}
+.woD-minor{color:var(--mu,#8a8f99);font-size:12px}

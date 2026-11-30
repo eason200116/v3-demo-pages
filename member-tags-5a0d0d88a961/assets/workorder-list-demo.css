@@ -133,3 +133,8 @@ textarea.woL-input{height:96px;padding:8px 10px;resize:vertical}
 .woL-tag-popover{position:fixed;z-index:10000;overflow:auto;padding:12px;border:1px solid var(--woL-line);border-radius:8px;background:var(--woL-bg);box-shadow:0 5px 18px color-mix(in srgb,var(--woL-muted) 30%,transparent);box-sizing:border-box;overscroll-behavior:contain}
 .woL-tag-popover-tags{display:flex;align-items:flex-start;flex-wrap:wrap;gap:6px}
 .woL-tag-popover-tags>.tg{height:auto;min-height:22px;min-width:0;max-width:100%;line-height:18px;padding:2px 6px;white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;word-break:break-word}
+
+.woL-tabs{display:flex;gap:4px;border-bottom:1px solid var(--line,#e5e7eb);margin-bottom:12px;flex-wrap:wrap}
+.woL-tabs .woL-tab{border:0;background:none;padding:7px 14px;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;border-radius:0;white-space:nowrap}
+.woL-tabs .woL-tab.is-active{color:var(--pri,#18a058);border-bottom-color:var(--pri,#18a058);font-weight:600}
+.woL-tab-empty{padding:60px 0;text-align:center}

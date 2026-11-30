@@ -242,22 +242,26 @@ function render(ticket,env){
  const listEdit=ticket._listEdit===true&&row.status==='systemProcessing';
  const showKyc=d.isIndiaTenant||!!env.isAdminSide,ownsUtr=showKyc&&type!==26&&(withdraw||!!row.utr);
  const mid=blank(row.memberId),timer=d.timerInfo||row.timerInfo;
- let info='<div class="woD-info-grid">'+value('工单号',escape(blank(row.ticketNo)))+value('工单类型','<span class="woD-tag">'+escape(TYPE[type]||row.ticketType||'--')+'</span>')+value('工单状态',status(row.status))+value('会员ID',escape(mid));
+ let info='<div class="woD-info-grid">'+value('工单状态',status(row.status))+value('会员ID',escape(mid));
  info+=value('会员标签','<div class="woD-member-tags">'+tags(row.memberId,row.tenantId,env)+'</div>',true)+value('提交时间',date(row.submitTime))+value('提交IP',escape(blank(row.ip)))+'</div>';
- let handle='<div class="woD-handle">'+value('处理人',escape(row.status==='processing'?blank(row.lockedBy):'--'))+value('派单时间',row.status==='processing'?date(row.lockTime):'--')+value('处理倒计时',escape(timer&&timer.handleText|| (row.status==='processing'&&row.lockTime?'未开始':'--')))+value('派单倒计时',escape(timer&&timer.dispatchText||'--'))+value('最后操作人',escape(blank(row.operator)))+value('最后操作时间',date(row.operateTime));
- if(one)handle+=value('首次回复时间',d.firstReplyAt?date(d.firstReplyAt):'未回复');handle+='</div>';
+ let handle='<div class="woD-handle">'+value('处理人',escape(row.status==='processing'?blank(row.lockedBy):'--'))+value('派单时间',row.status==='processing'?date(row.lockTime):'--')+value('处理倒计时',escape(timer&&timer.handleText|| (row.status==='processing'&&row.lockTime?'未开始':'--')))+value('派单倒计时',escape(timer&&timer.dispatchText||'--'));
+ if(one)handle+=value('首次回复时间',d.firstReplyAt?date(d.firstReplyAt):'未回复');handle+=value('最后操作','<span class="woD-minor">'+(row.operator?escape(row.operator)+(row.operateTime?' · '+date(row.operateTime):''):'--')+'</span>',!one)+'</div>';
  info+=handle;
- if(arrival){info+='<div class="woD-info-grid">'+value('三方转发状态',escape({waiting:'待回复',replied:'已回复',failed:'失败'}[d.forwardStatus]||'--'));
-  if(showKyc&&[6,25].includes(type))info+=value('收款账号',escape(blank(row.payeeAccount)));
-  if(showKyc)info+=value('KYC连接 / 验证时间',(row.kycConnected==null?'--':'<span class="woD-tag">'+(row.kycConnected?'已连接':'未连接')+'</span>')+(row.kycVerifyTime?'　'+date(row.kycVerifyTime):''),withdraw);
-  info+='</div>';
+ let pay='';
+ if(arrival){pay+='<div class="woD-info-grid">'+value('三方转发状态',escape({waiting:'待回复',replied:'已回复',failed:'失败'}[d.forwardStatus]||'--'));
+  if(showKyc&&[6,25].includes(type))pay+=value('收款账号',escape(blank(row.payeeAccount)));
+  if(showKyc)pay+=value('KYC连接 / 验证时间',(row.kycConnected==null?'--':'<span class="woD-tag">'+(row.kycConnected?'已连接':'未连接')+'</span>')+(row.kycVerifyTime?'　'+date(row.kycVerifyTime):''),withdraw);
+  pay+='</div>';
  }
- if(one&&d.historyTickets.length)info+=block('历史一对一工单','<ul class="woD-history">'+d.historyTickets.map((h,i)=>'<li><span>'+escape(h.ticketName||row.ticketName||'--')+'</span><time>'+date(h.time)+'</time><button class="woD-link" data-act="woDHistory" data-index="'+i+'">'+escape(h.id)+'</button></li>').join('')+'</ul>');
- if(d.memberOpenTickets.length)info+=block('该会员其他未结工单（'+d.memberOpenTickets.length+'）',table(['工单号','工单类型','工单状态','处理人','提交时间'],d.memberOpenTickets.map(t=>['<button class="woD-link" data-act="woDRelated" data-id="'+escape(t.id)+'">'+escape(t.ticketNo)+'</button>',escape(TYPE[t.ticketType]||t.ticketType),status(t.status),escape(blank(t.handler)),date(t.submitTime)])));
+ const histHtml=one&&d.historyTickets.length?('<ul class="woD-history">'+d.historyTickets.map((h,i)=>'<li><span>'+escape(h.ticketName||row.ticketName||'--')+'</span><time>'+date(h.time)+'</time><button class="woD-link" data-act="woDHistory" data-index="'+i+'">'+escape(h.id)+'</button></li>').join('')+'</ul>'):'';
+ const openHtml=d.memberOpenTickets.length?table(['工单号','工单类型','工单状态','处理人','提交时间'],d.memberOpenTickets.map(t=>['<button class="woD-link" data-act="woDRelated" data-id="'+escape(t.id)+'">'+escape(t.ticketNo)+'</button>',escape(TYPE[t.ticketType]||t.ticketType),status(t.status),escape(blank(t.handler)),date(t.submitTime)])):'';
  const remark='<div class="woD-remark-row"><div class="woD-remark-input"><textarea disabled rows="2" maxlength="1024" placeholder="请输入备注信息，会员可在进度查询看到">'+escape(row.remark||'')+'</textarea><span class="woD-counter">'+String(row.remark||'').length+' / 1024</span></div>'+(d.remarkAttachmentName?attachment(d.remarkAttachmentName,null,row,d,0):'')+'</div>';
  const logExtra=d.dispatchLogs.length>3?'<button class="woD-link" data-act="woDLogs">查看全部（'+d.dispatchLogs.length+'）</button>':'';
- let left=card('工单信息',info)+card('处理',block('备注（会员可见）',remark)+block('处理详情',logsHtml(d.dispatchLogs.slice(0,3)),logExtra));
- if(arrival){const forward=d.forwardReplies.length?d.forwardReplies.map(reply=>'<article class="woD-forward">'+value('回复时间',date(reply.replyTime)+'（'+escape({reply:'回复',custom:'自定义消息',auto:'自动化消息'}[reply.source]||reply.source||'--')+'）')+value('回复结果',escape(String(reply.message||'').replace('[图片]',''))+(reply.photoName?attachment(reply.photoName,'image',row,d,0):''))+'</article>').join(''):'<div class="woD-readonly-text">--</div>';left+=card('三方查询',block('三方查询结果','<div class="woD-readonly-text">'+escape(d.thirdQueryResult||'--')+'</div>')+block('三方转发查询',forward));}
+ let left=card('工单信息',info)+card('备注（会员可见）',remark);
+ if(arrival){const forward=d.forwardReplies.length?d.forwardReplies.map(reply=>'<article class="woD-forward">'+value('回复时间',date(reply.replyTime)+'（'+escape({reply:'回复',custom:'自定义消息',auto:'自动化消息'}[reply.source]||reply.source||'--')+'）')+value('回复结果',escape(String(reply.message||'').replace('[图片]',''))+(reply.photoName?attachment(reply.photoName,'image',row,d,0):''))+'</article>').join(''):'<div class="woD-readonly-text">--</div>';pay=block('支付信息',pay)+block('三方查询结果','<div class="woD-readonly-text">'+escape(d.thirdQueryResult||'--')+'</div>')+block('三方转发查询',forward);}
+ const tabs=[['log','处理详情',logsHtml(d.dispatchLogs)]];if(arrival)tabs.push(['third','支付与三方',pay]);if(openHtml)tabs.push(['open','其他未结工单（'+d.memberOpenTickets.length+'）',openHtml]);if(histHtml)tabs.push(['history','历史一对一工单',histHtml]);
+ const on=arrival?'third':openHtml?'open':'log';
+ left+='<section class="woD-card woD-tabs-card"><div class="woD-tabs">'+tabs.map(t=>'<button type="button" class="woD-tab'+(t[0]===on?' is-active':'')+'" data-act="woDTab" data-v="'+t[0]+'">'+escape(t[1])+'</button>').join('')+'</div>'+tabs.map(t=>'<div class="woD-pane" data-pane="'+t[0]+'"'+(t[0]===on?'':' hidden')+'>'+t[2]+'</div>').join('')+'</section>';
  let right='';
  if(arrival){
   if(ownsUtr&&!withdraw)right+=value('交易号',escape(blank(row.utr)));
@@ -281,6 +285,7 @@ function actions(env){return {
  async woDTurnManual(el){const modal=env.S&&env.S.m&&env.S.m(),row=modal&&modal.ticket,adapter=manualAdapter(env);if(!row||row._listEdit!==true||!adapter)return;const key=String(row.tenantId)+':'+row.id;if(MANUAL_BUSY.has(key))return;if(row.status!=='systemProcessing'){env.toast('该工单已不是系统处理中状态');return;}MANUAL_BUSY.add(key);el.disabled=true;try{const reply=await adapter(row);if(!reply||reply.result===false){env.toast(reply&&reply.msg==='notFound'?'工单不存在':reply&&reply.msg==='notSystemProcessing'?'该工单已不是系统处理中状态':reply&&reply.msg||'操作失败');return;}CACHE.delete(key);env.toast('已转人工');env.closeModal();if(env.render)env.render();}catch(error){env.toast('操作失败');}finally{MANUAL_BUSY.delete(key);el.disabled=false;}},
  woDAttachment(el){const src=el.dataset.src;if(src&&/^data:image\//.test(src))env.openModal({kind:'woDImage',name:el.dataset.name,src});else env.toast('原型没有真实文件，仅示意');},
  woDCopy(el){const text=el.dataset.content||'';if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(()=>env.toast('复制成功'),()=>env.toast('复制失败'));else env.toast('复制失败');},
+ woDTab(el){const box=el.closest('.woD-tabs-card');if(!box)return;box.querySelectorAll('.woD-tab').forEach(b=>b.classList.toggle('is-active',b===el));box.querySelectorAll('.woD-pane').forEach(p=>{p.hidden=p.dataset.pane!==el.dataset.v;});},
  woDLogs(){const d=current(env);if(d)env.openModal({kind:'woDLogs',woDDetail:d});},
  woDHistory(el){const d=current(env),h=d&&d.historyTickets[Number(el.dataset.index)];if(h)env.openModal({kind:'woDHistory',woDDetail:d,history:h});},
  woDRelated(el){const d=current(env);if(!d)return;const row=rowsOf(env).find(x=>same(x.id,el.dataset.id)&&same(x.tenantId,d.ticket.tenantId)&&same(x.memberId,d.ticket.memberId));if(row&&env.openTicket)env.openTicket(row);else env.toast('该工单不在当前演示数据中');}
