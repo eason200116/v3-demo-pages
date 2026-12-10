@@ -1,0 +1,1 @@
+import{U as e,g as t}from"./runtime-core.esm-bundler-Dzn_dHgJ.js";import{t as n}from"./_plugin-vue_export-helper-BDNMzG2s.js";var r={},i={"data-home-placeholder":``};function a(n,r){return e(),t(`div`,i)}var o=n(r,[[`render`,a],[`__file`,`EmptyHome.vue`]]);export{o as default};

@@ -1,0 +1,1 @@
+export{a as CanvasRenderer}from"./MotoRace-DlwuvH27-BLM0cP24.js";

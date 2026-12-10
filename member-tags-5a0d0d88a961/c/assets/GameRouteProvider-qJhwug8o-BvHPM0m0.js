@@ -1,1 +1,0 @@
-import{ht as e}from"./index-CF6SEjbf.js";import{O as t,w as n,z as r}from"./runtime-core.esm-bundler-DKS-Awd1.js";import{n as i}from"./vue-router-DDPKiYz-.js";var a=n({name:`GameRouteProvider`,setup(){let{getWebData:n}=e();return r(()=>{n()}),()=>t(i)}});export{a as default};

@@ -1,1 +1,0 @@
-import{q as e,w as t,z as n}from"./runtime-core.esm-bundler-DKS-Awd1.js";import{v as r}from"./reactivity.esm-bundler-DWuyX6UU.js";var i=t({__name:`ArClientOnly`,setup(t){let i=r(!1);return n(()=>{i.value=!0}),(t,n)=>i.value?e(t.$slots,`default`,{},void 0,void 0,0):e(t.$slots,`fallback`,{},void 0,void 0,1)}});export{i as t};
