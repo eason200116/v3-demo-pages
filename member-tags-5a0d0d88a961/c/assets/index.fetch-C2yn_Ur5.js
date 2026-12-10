@@ -1,0 +1,1 @@
+import{s as e}from"./dist-DrssoZ_v.js";import{r as t}from"./session-Cnh2sOdB.js";var n=e(async e=>{try{e.signal.throwIfAborted();let n=await t.home.getHomeContent({signal:e.signal});return e.signal.throwIfAborted(),n.code===0?n.data??{}:{}}catch(t){if(e.signal.aborted)throw t;return{}}},{key:`homeContent`});export{n as default};

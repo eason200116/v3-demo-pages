@@ -1,0 +1,1 @@
+function e(e,t=e.gameList?.length??0){let n=e.columnCount||3;return{rows:e.rowCount||Math.ceil(t/n),columns:n}}export{e as t};

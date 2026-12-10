@@ -1,0 +1,1 @@
+var e=[{slug:`playing-guide`,titleKey:`help.articles.playingGuide`},{slug:`privacy-policy`,titleKey:`help.articles.privacyPolicy`},{slug:`risk-disclosure`,titleKey:`help.articles.riskDisclosure`},{slug:`about-us`,titleKey:`help.articles.aboutUs`}];function t(t){return e.find(e=>e.slug===t)}export{t as n,e as t};

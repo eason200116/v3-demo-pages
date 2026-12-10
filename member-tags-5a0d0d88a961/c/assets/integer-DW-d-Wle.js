@@ -1,0 +1,1 @@
+import{H as e}from"./dist-Lswi60Tz.js";function t(t,n,r,i){return e(t)?t===void 0&&i?.allowUndefined===!0:typeof t==`number`&&Number.isSafeInteger(t)&&t>=n&&t<=r}export{t};

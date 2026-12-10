@@ -1,0 +1,1 @@
+.withdraw-history__row[data-v-981eceb7]:not(:first-child):after{top:-50%;z-index:1;border-inline-start:.5px dashed var(--main-color);content:"";height:100%;position:absolute;inset-inline-start:.25rem}@container (width>=620px){.withdraw-history__row[data-v-981eceb7]:after{display:none}}

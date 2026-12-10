@@ -1,0 +1,1 @@
+var e=`/v3-demo-pages/member-tags-5a0d0d88a961/c/assets/neutral-phone-hero-CtA_BNI-.png`;export{e as t};

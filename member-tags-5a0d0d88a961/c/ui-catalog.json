@@ -1,0 +1,1878 @@
+{
+  "schemaVersion": 2,
+  "releaseId": "ac787042-57f7-4922-934c-c2bf29cec365",
+  "layouts": [
+    {
+      "name": "91club",
+      "label": "91Club首页",
+      "tabbar": "club-capsule"
+    },
+    {
+      "name": "ar014",
+      "label": "AR014 首页",
+      "tabbar": "public-capsule"
+    },
+    {
+      "name": "ar104Home",
+      "label": "AR104 首页",
+      "tabbar": "orange-arch"
+    },
+    {
+      "name": "ar777-home",
+      "label": "AR777 游戏首页",
+      "tabbar": "notched"
+    },
+    {
+      "name": "black-gold-home",
+      "label": "黑金首页",
+      "tabbar": "gold-diamond"
+    },
+    {
+      "name": "blackElectronic",
+      "label": "黑色电子",
+      "tabbar": "electronic"
+    },
+    {
+      "name": "blue-home",
+      "label": "蓝色首页",
+      "tabbar": "classic-circle"
+    },
+    {
+      "name": "casino-classic",
+      "label": "经典赌场",
+      "tabbar": "notched"
+    },
+    {
+      "name": "coins-home",
+      "label": "Coins 游戏首页",
+      "tabbar": "classic-circle"
+    },
+    {
+      "name": "daman-home",
+      "label": "达曼首页",
+      "tabbar": "classic-circle"
+    },
+    {
+      "name": "electronic",
+      "label": "普通电子首页",
+      "tabbar": "classic-circle"
+    },
+    {
+      "name": "goGameHome",
+      "label": "GoGame 首页",
+      "tabbar": "classic-circle"
+    },
+    {
+      "name": "okwinHome",
+      "label": "Okwin 首页",
+      "tabbar": "okwin-circle"
+    },
+    {
+      "name": "okwinHome2",
+      "label": "Okwin2首页",
+      "tabbar": "neon-home"
+    },
+    {
+      "name": "onewin-home",
+      "label": "1Win首页",
+      "tabbar": "onewin"
+    },
+    {
+      "name": "orangeHome",
+      "label": "橙色首页",
+      "tabbar": "classic-circle"
+    },
+    {
+      "name": "public3-home",
+      "label": "公版3首页",
+      "tabbar": "public-capsule"
+    },
+    {
+      "name": "public5BlackGoldHome",
+      "label": "公版5黑金首页",
+      "tabbar": "floating-gold-home"
+    },
+    {
+      "name": "public5WhiteGreenHome",
+      "label": "公版5白绿首页",
+      "tabbar": "green-promote"
+    },
+    {
+      "name": "public6-home",
+      "label": "公版6首页",
+      "tabbar": "classic-circle"
+    },
+    {
+      "name": "public7Home",
+      "label": "公版7首页",
+      "tabbar": "purple-pedestal"
+    },
+    {
+      "name": "public8DarkBlueHome",
+      "label": "公版8深蓝首页",
+      "tabbar": "blue-glow"
+    },
+    {
+      "name": "public8DarkGreenHome",
+      "label": "公版8深绿首页",
+      "tabbar": "green-gold-notch"
+    },
+    {
+      "name": "public8DarkRedHome",
+      "label": "公版8深红首页",
+      "tabbar": "dark-red-arch"
+    },
+    {
+      "name": "public8Home",
+      "label": "公版8首页",
+      "tabbar": "purple-pedestal"
+    },
+    {
+      "name": "publicCHome",
+      "label": "公版C首页",
+      "tabbar": "dark-capsule"
+    },
+    {
+      "name": "rajaHome",
+      "label": "Raja 首页",
+      "tabbar": "raja"
+    },
+    {
+      "name": "red-home",
+      "label": "红色首页",
+      "tabbar": "classic-circle"
+    },
+    {
+      "name": "red096Home",
+      "label": "红096首页",
+      "tabbar": "black-red-circle"
+    },
+    {
+      "name": "red92-home",
+      "label": "红92首页",
+      "tabbar": "classic-circle"
+    },
+    {
+      "name": "sport-first",
+      "label": "体育优先",
+      "tabbar": "sports"
+    },
+    {
+      "name": "whiteGoldHome",
+      "label": "白金首页",
+      "tabbar": "classic-circle"
+    }
+  ],
+  "components": [
+    {
+      "name": "game.navigation.ar777",
+      "label": "AR777 分类导航",
+      "category": "navigation",
+      "layoutScope": [
+        "ar777-home"
+      ],
+      "props": {}
+    },
+    {
+      "name": "game.navigation.black-electronic",
+      "label": "黑色电子分类导航",
+      "category": "navigation",
+      "layoutScope": [
+        "blackElectronic"
+      ],
+      "props": {}
+    },
+    {
+      "name": "game.navigation.black-gold",
+      "label": "黑金分类导航",
+      "category": "navigation",
+      "layoutScope": [
+        "black-gold-home"
+      ],
+      "props": {
+        "background": {
+          "type": "string",
+          "label": "导航背景",
+          "valueType": "image-upload",
+          "componentsProps": {
+            "accept": "image/*"
+          }
+        }
+      }
+    },
+    {
+      "name": "game.navigation.blue",
+      "label": "蓝色分类导航",
+      "category": "navigation",
+      "layoutScope": [
+        "blue-home"
+      ],
+      "props": {
+        "background": {
+          "type": "string",
+          "label": "导航背景",
+          "valueType": "image-upload",
+          "componentsProps": {
+            "accept": "image/*"
+          }
+        }
+      }
+    },
+    {
+      "name": "game.navigation.club91",
+      "label": "91Club 分类导航",
+      "category": "navigation",
+      "layoutScope": [
+        "91club"
+      ],
+      "props": {}
+    },
+    {
+      "name": "game.navigation.coins",
+      "label": "Coins 锚点导航",
+      "category": "navigation",
+      "layoutScope": [
+        "coins-home"
+      ],
+      "props": {
+        "artwork": {
+          "type": "object",
+          "label": "按导航节点标识关联的卡片插画"
+        }
+      }
+    },
+    {
+      "name": "game.navigation.daman",
+      "label": "Daman 分类导航",
+      "category": "navigation",
+      "layoutScope": [
+        "daman-home"
+      ],
+      "props": {
+        "background": {
+          "type": "string",
+          "label": "导航背景",
+          "valueType": "image-upload",
+          "componentsProps": {
+            "accept": "image/*"
+          }
+        }
+      }
+    },
+    {
+      "name": "game.navigation.okwin2",
+      "label": "Okwin2 分类导航",
+      "category": "navigation",
+      "layoutScope": [
+        "okwinHome2"
+      ],
+      "props": {
+        "background": {
+          "type": "string",
+          "label": "导航背景",
+          "valueType": "image-upload",
+          "componentsProps": {
+            "accept": "image/*"
+          }
+        }
+      }
+    },
+    {
+      "name": "game.navigation.onewin",
+      "label": "OneWin 分类导航",
+      "category": "navigation",
+      "layoutScope": [
+        "onewin-home"
+      ],
+      "props": {
+        "variant": {
+          "type": "string",
+          "enum": [
+            "header",
+            "sidebar",
+            "bottom"
+          ],
+          "default": "header",
+          "label": "展示位置"
+        },
+        "collapsed": {
+          "type": "boolean",
+          "default": false,
+          "label": "折叠侧栏"
+        }
+      }
+    },
+    {
+      "name": "game.navigation.public3",
+      "label": "Public3 分类导航",
+      "category": "navigation",
+      "layoutScope": [
+        "public3-home"
+      ],
+      "props": {
+        "vertical": {
+          "type": "boolean",
+          "default": false,
+          "label": "纵向排列"
+        },
+        "collapsed": {
+          "type": "boolean",
+          "default": false,
+          "label": "折叠侧栏"
+        }
+      }
+    },
+    {
+      "name": "game.navigation.public5",
+      "label": "Public5 分类导航",
+      "category": "navigation",
+      "layoutScope": [
+        "public5BlackGoldHome"
+      ],
+      "props": {}
+    },
+    {
+      "name": "game.navigation.public6",
+      "label": "Public6 分类导航",
+      "category": "navigation",
+      "layoutScope": [
+        "public6-home"
+      ],
+      "props": {
+        "sidebar": {
+          "type": "boolean",
+          "default": false,
+          "label": "侧栏排列"
+        },
+        "collapsed": {
+          "type": "boolean",
+          "default": false,
+          "label": "折叠侧栏"
+        }
+      }
+    },
+    {
+      "name": "game.navigation.red",
+      "label": "Red 分类导航",
+      "category": "navigation",
+      "layoutScope": [
+        "red-home"
+      ],
+      "props": {}
+    },
+    {
+      "name": "game.navigation.red92",
+      "label": "Red92 分类导航",
+      "category": "navigation",
+      "layoutScope": [
+        "red92-home"
+      ],
+      "props": {}
+    },
+    {
+      "name": "game.navigation.whitegold",
+      "label": "WhiteGold 分类导航",
+      "category": "navigation",
+      "layoutScope": [
+        "whiteGoldHome"
+      ],
+      "props": {
+        "vertical": {
+          "type": "boolean",
+          "default": false,
+          "label": "纵向排列"
+        },
+        "collapsed": {
+          "type": "boolean",
+          "default": false,
+          "label": "折叠侧栏"
+        }
+      }
+    },
+    {
+      "name": "game.section.ar777",
+      "label": "AR777 分类游戏宫格",
+      "category": "section",
+      "layoutScope": [
+        "ar777-home"
+      ],
+      "gameScope": [
+        0,
+        3,
+        6,
+        11,
+        12,
+        13
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.ar777-featured",
+      "label": "AR777 主推游戏",
+      "category": "section",
+      "layoutScope": [
+        "ar777-home"
+      ],
+      "gameScope": [
+        11,
+        12,
+        13
+      ],
+      "props": {}
+    },
+    {
+      "name": "game.section.ar777-hot",
+      "label": "AR777 热门游戏货架",
+      "category": "section",
+      "layoutScope": [
+        "ar777-home"
+      ],
+      "gameScope": [
+        11,
+        12,
+        13
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.ar777-ranking",
+      "label": "AR777 游戏排行",
+      "category": "section",
+      "layoutScope": [
+        "ar777-home"
+      ],
+      "gameScope": [
+        11,
+        12,
+        13
+      ],
+      "props": {}
+    },
+    {
+      "name": "game.section.black-electronic-game-shelf",
+      "label": "黑色电子游戏货架",
+      "category": "section",
+      "layoutScope": [
+        "blackElectronic"
+      ],
+      "gameScope": [
+        3,
+        6,
+        11,
+        12,
+        13
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.black-electronic-games",
+      "label": "黑色电子游戏网格",
+      "category": "section",
+      "layoutScope": [
+        "blackElectronic"
+      ],
+      "gameScope": [
+        3,
+        6,
+        11,
+        12,
+        13
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.black-electronic-vendors",
+      "label": "黑色电子厂商入口",
+      "category": "section",
+      "layoutScope": [
+        "blackElectronic"
+      ],
+      "gameScope": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "props": {}
+    },
+    {
+      "name": "game.section.black-gold-games",
+      "label": "黑金游戏网格",
+      "category": "section",
+      "layoutScope": [
+        "black-gold-home"
+      ],
+      "gameScope": [
+        3,
+        6,
+        11,
+        12,
+        13
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.black-gold-vendors",
+      "label": "黑金厂商网格",
+      "category": "section",
+      "layoutScope": [
+        "black-gold-home"
+      ],
+      "gameScope": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.blue-games",
+      "label": "蓝色子游戏网格",
+      "category": "section",
+      "layoutScope": [
+        "blue-home"
+      ],
+      "gameScope": [
+        3,
+        6,
+        11,
+        12,
+        13
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.blue-lottery",
+      "label": "蓝色彩票玩法",
+      "category": "section",
+      "layoutScope": [
+        "blue-home"
+      ],
+      "gameScope": [
+        0
+      ],
+      "props": {}
+    },
+    {
+      "name": "game.section.blue-vendor-features",
+      "label": "蓝色厂商信息卡",
+      "category": "section",
+      "layoutScope": [
+        "blue-home"
+      ],
+      "gameScope": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "props": {}
+    },
+    {
+      "name": "game.section.blue-vendors",
+      "label": "蓝色厂商竖卡",
+      "category": "section",
+      "layoutScope": [
+        "blue-home"
+      ],
+      "gameScope": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.casino",
+      "label": "经典赌场游戏货架",
+      "category": "section",
+      "layoutScope": [
+        "casino-classic"
+      ],
+      "gameScope": [
+        3,
+        6,
+        11,
+        12,
+        13
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        },
+        "ranked": {
+          "type": "boolean"
+        }
+      }
+    },
+    {
+      "name": "game.section.club91-game-shelf",
+      "label": "91Club 游戏轮播",
+      "category": "section",
+      "layoutScope": [
+        "91club"
+      ],
+      "gameScope": [
+        3,
+        6,
+        11,
+        12,
+        13
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.club91-games",
+      "label": "91Club 游戏网格",
+      "category": "section",
+      "layoutScope": [
+        "91club"
+      ],
+      "gameScope": [
+        3,
+        6,
+        11,
+        12,
+        13
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.club91-vendor-games",
+      "label": "91Club 厂商子游戏",
+      "category": "section",
+      "layoutScope": [
+        "91club"
+      ],
+      "gameScope": [
+        1,
+        2,
+        5
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.club91-vendor-shelf",
+      "label": "91Club 厂商轮播",
+      "category": "section",
+      "layoutScope": [
+        "91club"
+      ],
+      "gameScope": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.coins",
+      "label": "Coins 游戏货架",
+      "category": "section",
+      "layoutScope": [
+        "coins-home"
+      ],
+      "gameScope": [
+        3,
+        6,
+        11,
+        12,
+        13
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        },
+        "ranked": {
+          "type": "boolean"
+        }
+      }
+    },
+    {
+      "name": "game.section.daman",
+      "label": "Daman 游戏货架",
+      "category": "section",
+      "layoutScope": [
+        "daman-home"
+      ],
+      "gameScope": "public",
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.games",
+      "label": "普通游戏卡片",
+      "category": "section",
+      "layoutScope": "public",
+      "gameScope": [
+        3,
+        6,
+        11,
+        12,
+        13
+      ],
+      "props": {}
+    },
+    {
+      "name": "game.section.lottery",
+      "label": "彩票横卡",
+      "category": "section",
+      "layoutScope": "public",
+      "gameScope": [
+        0
+      ],
+      "props": {}
+    },
+    {
+      "name": "game.section.okwin2-vendor-games",
+      "label": "Okwin2 厂商子游戏",
+      "category": "section",
+      "layoutScope": [
+        "okwinHome2"
+      ],
+      "gameScope": [
+        1,
+        2,
+        5
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.onewin",
+      "label": "OneWin 游戏货架",
+      "category": "section",
+      "layoutScope": [
+        "onewin-home"
+      ],
+      "gameScope": [
+        3,
+        6,
+        11,
+        12,
+        13
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.public-game-grid",
+      "label": "公版游戏网格",
+      "category": "section",
+      "layoutScope": "public",
+      "gameScope": [
+        3,
+        6,
+        11,
+        12,
+        13
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.public-game-shelf",
+      "label": "公版游戏货架",
+      "category": "section",
+      "layoutScope": [
+        "public5BlackGoldHome"
+      ],
+      "gameScope": [
+        3,
+        6,
+        11,
+        12,
+        13
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.public-lottery-grid",
+      "label": "公版彩票网格",
+      "category": "section",
+      "layoutScope": "public",
+      "gameScope": [
+        0
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.public-vendor-games",
+      "label": "公版厂商子游戏",
+      "category": "section",
+      "layoutScope": [
+        "public5BlackGoldHome",
+        "public3-home"
+      ],
+      "gameScope": [
+        1,
+        2,
+        5
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.public-vendor-grid",
+      "label": "公版厂商网格",
+      "category": "section",
+      "layoutScope": "public",
+      "gameScope": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "props": {}
+    },
+    {
+      "name": "game.section.public-vendor-shelf",
+      "label": "公版厂商货架",
+      "category": "section",
+      "layoutScope": [
+        "public5BlackGoldHome"
+      ],
+      "gameScope": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.public-vendors",
+      "label": "公版厂商入口",
+      "category": "section",
+      "layoutScope": "public",
+      "gameScope": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.public3-game-shelf",
+      "label": "Public3 游戏货架",
+      "category": "section",
+      "layoutScope": [
+        "public3-home"
+      ],
+      "gameScope": [
+        0,
+        3,
+        6,
+        11,
+        12,
+        13
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.public3-vendor-shelf",
+      "label": "Public3 厂商封面货架",
+      "category": "section",
+      "layoutScope": [
+        "public3-home"
+      ],
+      "gameScope": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.recommended",
+      "label": "推荐游戏卡片",
+      "category": "section",
+      "layoutScope": "public",
+      "gameScope": [
+        11,
+        12,
+        13
+      ],
+      "props": {}
+    },
+    {
+      "name": "game.section.sport",
+      "label": "Sport 游戏货架",
+      "category": "section",
+      "layoutScope": [
+        "sport-first"
+      ],
+      "gameScope": [
+        3,
+        6,
+        11,
+        12,
+        13
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.vendors",
+      "label": "厂商卡片",
+      "category": "section",
+      "layoutScope": "public",
+      "gameScope": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "props": {
+        "cardAspect": {
+          "type": "string",
+          "default": "portrait",
+          "label": "卡片比例",
+          "valueType": "n-select",
+          "componentsProps": {
+            "options": [
+              {
+                "label": "方形",
+                "value": "square"
+              },
+              {
+                "label": "竖版",
+                "value": "portrait"
+              },
+              {
+                "label": "横版",
+                "value": "landscape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "game.section.whitegold-lottery",
+      "label": "彩票玩法方卡",
+      "category": "section",
+      "layoutScope": [
+        "whiteGoldHome",
+        "black-gold-home"
+      ],
+      "gameScope": [
+        0
+      ],
+      "props": {}
+    }
+  ],
+  "themes": [
+    {
+      "key": "bcgame",
+      "label": "翠绿·炭黑（BC游戏）",
+      "mainColor": "#24ee89",
+      "bgColor": "#232626",
+      "tone": "dark"
+    },
+    {
+      "key": "betfury",
+      "label": "玫红·墨黑（BetFury）",
+      "mainColor": "#ed1d49",
+      "bgColor": "#0d131c",
+      "tone": "dark"
+    },
+    {
+      "key": "blue",
+      "label": "蓝色·冷白",
+      "mainColor": "#4781ff",
+      "bgColor": "#F7F8FF",
+      "tone": "light"
+    },
+    {
+      "key": "brightBlueWhite",
+      "label": "亮蓝·暖白",
+      "mainColor": "#1A8CFF",
+      "bgColor": "#F2F2F1",
+      "tone": "light"
+    },
+    {
+      "key": "brightRedDarkRed",
+      "label": "亮红·暗红",
+      "mainColor": "#fa484c",
+      "bgColor": "#2c0001",
+      "tone": "dark"
+    },
+    {
+      "key": "brownGoldWhite",
+      "label": "棕金·冷白",
+      "mainColor": "#B1835A",
+      "bgColor": "#F7F8FF",
+      "tone": "light"
+    },
+    {
+      "key": "cyanNavy",
+      "label": "青绿·藏蓝",
+      "mainColor": "#00ECBE",
+      "bgColor": "#05012B",
+      "tone": "dark"
+    },
+    {
+      "key": "damanBlue",
+      "label": "天蓝·靛蓝（达曼）",
+      "mainColor": "#61a9ff",
+      "bgColor": "#22275B",
+      "tone": "dark"
+    },
+    {
+      "key": "electronicRoseBlack",
+      "label": "玫红·墨黑（电子）",
+      "mainColor": "#fa2367",
+      "bgColor": "#0e131b",
+      "tone": "dark"
+    },
+    {
+      "key": "goGame",
+      "label": "蓝色·墨黑（GoGame）",
+      "mainColor": "#558EEB",
+      "bgColor": "#0E131B",
+      "tone": "dark"
+    },
+    {
+      "key": "goldBlack",
+      "label": "金色·炭黑",
+      "mainColor": "#d9ac4f",
+      "bgColor": "#242424",
+      "tone": "dark"
+    },
+    {
+      "key": "goldNavy",
+      "label": "金黄·深蓝",
+      "mainColor": "#F5CC2C",
+      "bgColor": "#001534",
+      "tone": "dark"
+    },
+    {
+      "key": "goldWhite",
+      "label": "金黄·暖白",
+      "mainColor": "#F5CC2C",
+      "bgColor": "#F2F2F1",
+      "tone": "light"
+    },
+    {
+      "key": "green",
+      "label": "翠绿·暖白",
+      "mainColor": "#06B36A",
+      "bgColor": "#F2F2F1",
+      "tone": "light"
+    },
+    {
+      "key": "iceBluePurpleBlack",
+      "label": "冰蓝紫·炭黑",
+      "mainColor": "#7dc8ff",
+      "bgColor": "#121618",
+      "tone": "dark"
+    },
+    {
+      "key": "lightBlue",
+      "label": "浅青蓝·冷白",
+      "mainColor": "#6EC9DF",
+      "bgColor": "#F7F8FF",
+      "tone": "light"
+    },
+    {
+      "key": "okwin2",
+      "label": "薄荷青·藏蓝（Okwin2）",
+      "mainColor": "#00ECBE",
+      "bgColor": "#05012B",
+      "tone": "dark"
+    },
+    {
+      "key": "orange",
+      "label": "橙色·冷白",
+      "mainColor": "#ED8A1F",
+      "bgColor": "#F7F8FF",
+      "tone": "light"
+    },
+    {
+      "key": "orangeGoldTeal",
+      "label": "橙金·深青绿",
+      "mainColor": "#ffb034",
+      "bgColor": "#001616",
+      "tone": "dark"
+    },
+    {
+      "key": "public3BdgWineGoldDarkRed",
+      "label": "酒红·暗红（公版3 BDG）",
+      "mainColor": "#902a32",
+      "bgColor": "#240005",
+      "tone": "dark"
+    },
+    {
+      "key": "public3BlueWhite",
+      "label": "宝蓝·浅蓝白（公版3）",
+      "mainColor": "rgb(67, 109, 244)",
+      "bgColor": "#EBF2FB",
+      "tone": "light"
+    },
+    {
+      "key": "public3CoralPinkBlack",
+      "label": "珊瑚粉·暖黑（公版3）",
+      "mainColor": "rgba(245, 124, 123, 1)",
+      "bgColor": "#100c0c",
+      "tone": "dark"
+    },
+    {
+      "key": "public3CyanBlueBlack",
+      "label": "青绿·墨黑（公版3）",
+      "mainColor": "rgb(7, 221, 209)",
+      "bgColor": "#13181e",
+      "tone": "dark"
+    },
+    {
+      "key": "public3CyanLimeBlack",
+      "label": "青绿·紫黑（公版3）",
+      "mainColor": "rgb(7, 221, 209)",
+      "bgColor": "#15131E",
+      "tone": "dark"
+    },
+    {
+      "key": "public3DmwinSkyBlueBlack",
+      "label": "天蓝·墨黑（公版3 Dmwin）",
+      "mainColor": "#29beff",
+      "bgColor": "#121314",
+      "tone": "dark"
+    },
+    {
+      "key": "public3NavyWhite",
+      "label": "藏蓝·浅蓝白（公版3）",
+      "mainColor": "#02457C",
+      "bgColor": "#F4FAFF",
+      "tone": "light"
+    },
+    {
+      "key": "public3OrangeGoldBlack",
+      "label": "橙金·暖黑（公版3）",
+      "mainColor": "rgb(240, 150, 14)",
+      "bgColor": "#1a1918",
+      "tone": "dark"
+    },
+    {
+      "key": "public3PinkPurpleWhite",
+      "label": "粉紫·暖白（公版3）",
+      "mainColor": "#f390f7",
+      "bgColor": "#f2f2f1",
+      "tone": "light"
+    },
+    {
+      "key": "public5GoldBlack",
+      "label": "金黄·紫黑（公版5）",
+      "mainColor": "#FED358",
+      "bgColor": "#110D14",
+      "tone": "dark"
+    },
+    {
+      "key": "public5GoldWhite",
+      "label": "金黄·冷白（公版5）",
+      "mainColor": "#F9BB0B",
+      "bgColor": "#F5F6FF",
+      "tone": "light"
+    },
+    {
+      "key": "public5GreenWhite",
+      "label": "翠绿·暖白（公版5）",
+      "mainColor": "#0cd781",
+      "bgColor": "#f2f2f1",
+      "tone": "light"
+    },
+    {
+      "key": "public5LavenderIndigo",
+      "label": "浅蓝紫·深靛（公版5）",
+      "mainColor": "#a39fed",
+      "bgColor": "#1c1a3f",
+      "tone": "dark"
+    },
+    {
+      "key": "public6GreenWhite",
+      "label": "深绿·暖白（公版6）",
+      "mainColor": "#006b23",
+      "bgColor": "#f2f2f1",
+      "tone": "light"
+    },
+    {
+      "key": "public7LavenderBlack",
+      "label": "浅紫·紫黑（公版7）",
+      "mainColor": "#a08fff",
+      "bgColor": "#1a1a2c",
+      "tone": "dark"
+    },
+    {
+      "key": "public8BluePurpleBlack",
+      "label": "亮蓝·蓝紫黑（公版8）",
+      "mainColor": "#629eff",
+      "bgColor": "#14122e",
+      "tone": "dark"
+    },
+    {
+      "key": "public8BlueWhite",
+      "label": "亮蓝·暖白（公版8）",
+      "mainColor": "#488ffd",
+      "bgColor": "#f2f2f1",
+      "tone": "light"
+    },
+    {
+      "key": "public8GoldGreen",
+      "label": "金黄·墨绿（公版8）",
+      "mainColor": "#ddb85d",
+      "bgColor": "#010806",
+      "tone": "dark"
+    },
+    {
+      "key": "public8JadeWhite",
+      "label": "翡翠绿·暖白（公版8）",
+      "mainColor": "#00997a",
+      "bgColor": "#f2f2f1",
+      "tone": "light"
+    },
+    {
+      "key": "public8OrangeRedWhite",
+      "label": "橘红·暖白（公版8）",
+      "mainColor": "#ff5a3d",
+      "bgColor": "#fff7f4",
+      "tone": "light"
+    },
+    {
+      "key": "public8RoseDarkRed",
+      "label": "玫红·酒红（公版8）",
+      "mainColor": "#fb5568",
+      "bgColor": "#4a0011",
+      "tone": "dark"
+    },
+    {
+      "key": "public9GoldGreen",
+      "label": "金黄·墨绿（公版9）",
+      "mainColor": "#ddb85d",
+      "bgColor": "#010806",
+      "tone": "dark"
+    },
+    {
+      "key": "publicCGreenBlack",
+      "label": "亮绿·墨黑（公版C）",
+      "mainColor": "#20d374",
+      "bgColor": "#111217",
+      "tone": "dark"
+    },
+    {
+      "key": "purple",
+      "label": "紫色·暖白",
+      "mainColor": "#9A2CE3",
+      "bgColor": "#F2F2F1",
+      "tone": "light"
+    },
+    {
+      "key": "raja",
+      "label": "金黄·暗红（Raja）",
+      "mainColor": "#F3BD0B",
+      "bgColor": "#380A09",
+      "tone": "dark"
+    },
+    {
+      "key": "red",
+      "label": "柔红·冷白",
+      "mainColor": "#f95959",
+      "bgColor": "#F7F8FF",
+      "tone": "light"
+    },
+    {
+      "key": "scarletWhite",
+      "label": "朱红·冷白",
+      "mainColor": "#f2413b",
+      "bgColor": "#F7F8FF",
+      "tone": "light"
+    }
+  ]
+}

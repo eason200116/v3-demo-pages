@@ -1,0 +1,1 @@
+.recharge-history__row[data-v-db8cac5e]:not(:first-child):after{top:-50%;z-index:1;border-inline-start:.5px dashed var(--main-color);content:"";height:100%;position:absolute;inset-inline-start:.25rem}@container (width>=620px){.recharge-history__row[data-v-db8cac5e]:after{display:none}}

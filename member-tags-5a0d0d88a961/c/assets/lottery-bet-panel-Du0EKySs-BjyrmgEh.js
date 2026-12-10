@@ -1,0 +1,1 @@
+function e(e){if(e===null||e===``)return`neutral`;if(e===`green`)return`green`;if(e===`red`)return`red`;if(e===`violet`)return`violet`;if(e===`small`)return`blue`;if(e===`big`)return`orange`;let t=Number(e);return Number.isNaN(t)?`neutral`:t===0?`red-violet`:t===5?`green-violet`:t%2==0?`red`:`green`}export{e as t};

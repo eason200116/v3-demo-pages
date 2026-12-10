@@ -1,0 +1,1 @@
+.user-avatar[data-v-56532e48]{width:var(--avatar-size,70px);height:var(--avatar-size,70px);box-shadow:0 0 0 clamp(2px, calc(var(--avatar-size,70px) * .05), 4px) var(--bg-color-l1), 0 0 0 calc(clamp(2px, calc(var(--avatar-size,70px) * .05), 4px) + 1px) var(--bg-color-l3);border-radius:50%;flex-shrink:0;transition:box-shadow .2s}

@@ -1,0 +1,1 @@
+.transaction__row[data-v-e8cc1ada]:not(:first-child):after{top:-50%;z-index:1;border-inline-start:.5px dashed var(--main-color);content:"";height:100%;position:absolute;inset-inline-start:.25rem}@container (width>=620px){.transaction__row[data-v-e8cc1ada]:after{display:none}}

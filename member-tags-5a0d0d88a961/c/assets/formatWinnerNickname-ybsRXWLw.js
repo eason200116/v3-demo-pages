@@ -1,0 +1,1 @@
+function e(e=``){if(!e)return``;let t=Array.from(e),n=t.length>=7?3:Math.min(2,Math.floor(t.length/2));return`${t.slice(0,n).join(``)}***${n?t.slice(-n).join(``):``}`}export{e as t};
