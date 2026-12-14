@@ -2262,6 +2262,17 @@ var FREQ2TIMES={&#x27;每日首次登录一次&#x27;:&#x27;每天一次&#x27;,&#
 function times2freq(t){ return t===&#x27;每天一次&#x27;?&#x27;每日首次登录一次&#x27;:t===&#x27;只弹一次&#x27;?&#x27;仅一次&#x27;:&#x27;每次登录&#x27;; }
 POPUPS.forEach(function(p){ p.ptype=&#x27;普通公告&#x27;; p.dlg=&#x27;&#x27;; p.loginState=&#x27;已登录&#x27;; p.when=&#x27;登录后进入大厅&#x27;; p.pages=[&#x27;首页&#x27;]; p.times=FREQ2TIMES[p.freq]||&#x27;每天一次&#x27;; if(p.times===&#x27;只弹一次&#x27;) p.nr=&#x27;--&#x27;; p.st=&#x27;&#x27;; p.et=&#x27;&#x27;; });
 POPUPS[0].when=&#x27;连续玩满一段时间&#x27;; POPUPS[0].wn=&#x27;60&#x27;; POPUPS[0].pages=[&#x27;游戏内&#x27;]; POPUPS[1].when=&#x27;多日没来再登录&#x27;; POPUPS[1].wn=&#x27;7&#x27;; POPUPS[2].when=&#x27;退出游戏回到大厅&#x27;; POPUPS[3].when=&#x27;多日没来再登录&#x27;; POPUPS[3].wn=&#x27;7&#x27;; POPUPS[4].when=&#x27;退出游戏回到大厅&#x27;; POPUPS[5].when=&#x27;注册后进入大厅&#x27;; POPUPS[13].when=&#x27;退出游戏回到大厅&#x27;; POPUPS[14].when=&#x27;充值成功后&#x27;; POPUPS[14].content=&quot;充值已到账，本周热门游戏「急速兔子」正在爆奖，点按钮马上开玩。&quot;; POPUPS[9].when=&#x27;连续玩满一段时间&#x27;; POPUPS[9].wn=&#x27;60&#x27;; POPUPS[9].pages=[&#x27;游戏内&#x27;]; POPUPS[11].st=&#x27;2026-11-11T00:00&#x27;; POPUPS[11].et=&#x27;2026-11-12T04:00&#x27;; POPUPS[0].content=&quot;今天完成 3 个每日任务就能领 ₹50 奖金，任务每晚 24:00 刷新。点按钮去活动页领取。&quot;; POPUPS[1].content=&quot;11 月 11 日至 11 月 17 日，每笔充值最高加送 20%，奖金当天到账。点按钮去活动中心参加。&quot;; POPUPS[2].content=&quot;好友用你的邀请链接注册并首充满 ₹500，你就得 ₹100，人数不限，11 月 30 日截止。点按钮去拿邀请链接。&quot;; POPUPS[3].content=&quot;充值、提现没到账或账号有问题，点按钮直接找在线客服，平均 1 分钟内回复。&quot;; POPUPS[4].content=&quot;单笔 ₹100 起提，审核提速后最快 3 分钟到账。点按钮去提现。&quot;; POPUPS[5].content=&quot;注册后 7 天内首次充值满 ₹100，加送 100%，最高送 ₹1,000。点按钮去充值。&quot;; POPUPS[6].content=&quot;好友注册并首充满 ₹500，你得 ₹100，11 月 30 日截止。点按钮去拿邀请链接。&quot;; POPUPS[8].content=&quot;PG 新游戏「急速兔子」已上线，11 月 15 日前首玩送 ₹20 体验金。点按钮直接进游戏。&quot;; POPUPS[9].content=&quot;11 月起 VIP 每月礼金上调，VIP5 每月可领 ₹5,000，每月 1 日自动发放。点按钮去 VIP 页面看你的等级。&quot;; POPUPS[11].content=&quot;11 月 12 日 02:00-04:00 系统维护，期间无法充值和提现，维护结束自动恢复。&quot;; POPUPS[12].content=&quot;本周 IM 体育热门赛事开赛，首笔投注输了返 ₹50，11 月 17 日截止。点按钮直接进体育。&quot;; POPUPS[10].aud=&#x27;ids&#x27;; POPUPS[10].ids=&#x27;1100013,1100023,1100053&#x27;; POPUPS[10].et=&#x27;2026-12-31T23:59&#x27;;
+(function(){
+  function NP(s,title,jt,jc,freq,when,pages,ls,content){ var p=P(s,true,title,jt,jc,freq,&#x27;不提示&#x27;,&#x27;yunying01&#x27;,&#x27;2026-11-10 18:00&#x27;); p.ptype=&#x27;普通公告&#x27;; p.dlg=&#x27;&#x27;; p.loginState=ls; p.when=when; p.pages=pages; p.times=FREQ2TIMES[freq]||&#x27;每天一次&#x27;; if(p.times===&#x27;只弹一次&#x27;) p.nr=&#x27;--&#x27;; p.st=&#x27;&#x27;; p.et=&#x27;&#x27;; p.content=content; return p; }
+  var a=NP(215,&#x27;注册就送 ₹100 体验金&#x27;,&#x27;跳转内部页面&#x27;,&#x27;充值页面&#x27;,&#x27;每次登录&#x27;,&#x27;访客进入大厅&#x27;,[&#x27;首页&#x27;],&#x27;未登录&#x27;,&#x27;现在注册即送 ₹100 体验金，首充满 ₹100 再送 100%。点按钮注册并充值。&#x27;);
+  var b=NP(214,&#x27;游戏内充值返利 5%&#x27;,&#x27;跳转内部页面&#x27;,&#x27;充值页面&#x27;,&#x27;每日首次登录一次&#x27;,&#x27;进入游戏&#x27;,[&#x27;游戏内&#x27;],&#x27;已登录&#x27;,&#x27;在游戏内充值，每笔返利 5%，返利当天到账，11 月 30 日截止。点按钮去充值。&#x27;);
+  var c=NP(213,&#x27;连输 5 局送 ₹30 安慰金&#x27;,&#x27;跳转内部页面&#x27;,&#x27;活动中心页面&#x27;,&#x27;每日首次登录一次&#x27;,&#x27;连续输了几局&#x27;,[&#x27;游戏内&#x27;],&#x27;已登录&#x27;,&#x27;今天连续输满 5 局，送 ₹30 安慰金，每天限领 1 次。点按钮去活动中心领取。&#x27;); c.wn=&#x27;5&#x27;;
+  var e=NP(212,&#x27;充值到账，再充加赠 10%&#x27;,&#x27;跳转内部页面&#x27;,&#x27;充值页面&#x27;,&#x27;每次登录&#x27;,&#x27;充值成功后&#x27;,[&#x27;游戏内&#x27;],&#x27;已登录&#x27;,&#x27;充值已到账。今天再充一笔满 ₹500，加赠 10%，最高送 ₹200。点按钮继续充值。&#x27;);
+  var f=NP(211,&#x27;每日签到领 ₹10&#x27;,&#x27;跳转内部页面&#x27;,&#x27;任务中心页面&#x27;,&#x27;每日首次登录一次&#x27;,&#x27;登录后进入大厅&#x27;,[&#x27;首页&#x27;],&#x27;已登录&#x27;,&#x27;每天登录签到领 ₹10，连续签到 7 天再送 ₹50。点按钮去任务中心签到。&#x27;);
+  var g=NP(210,&#x27;VIP 专属客服已上线&#x27;,&#x27;跳转内部页面&#x27;,&#x27;客服页面&#x27;,&#x27;仅一次&#x27;,&#x27;登录后进入大厅&#x27;,[&#x27;首页&#x27;],&#x27;已登录&#x27;,&#x27;您已开通 VIP 专属客服，充值、提现问题优先处理，平均 30 秒内回复。点按钮联系专属客服。&#x27;); g.aud=&#x27;ids&#x27;; g.ids=&#x27;1100013,1100023&#x27;;
+  var h=NP(209,&#x27;提现到账时间调整通知&#x27;,&#x27;无&#x27;,&#x27;--&#x27;,&#x27;每日首次登录一次&#x27;,&#x27;退出游戏回到大厅&#x27;,[&#x27;首页&#x27;],&#x27;已登录&#x27;,&#x27;11 月 15 日起，单笔 ₹10,000 以上的提现改为 30 分钟内到账，₹10,000 以下不变。&#x27;);
+  POPUPS.push(a,b,c,e,f,g,h);
+})();
 var SCROLLS=[
   [&#x27;30&#x27;,&#x27;大额赢钱展示&#x27;,&#x27;恭喜 {会员ID} 在 {游戏名} 赢得 {金额}！&#x27;,&#x27;大额赢钱跑马灯&#x27;],
   [&#x27;29&#x27;,&#x27;新手任务奖励翻倍&#x27;,&#x27;注册 7 天内完成新手任务，奖励翻倍，最高 ₹200，到活动页领取。&#x27;],
@@ -2302,6 +2313,9 @@ var PUSHES=[
     PT([1],&#x27;老会员回归礼包已开启&#x27;,&#x27;好久不见，回归礼包已为您开启，登录即可领取。&#x27;,&#x27;回归礼包-Firebase&#x27;,&#x27;10:30&#x27;),
     PT([5],&#x27;电子大奖赛·周末场开启&#x27;,&#x27;电子大奖赛·周末场已开启，快来参加。&#x27;,&#x27;大奖赛-Firebase&#x27;,&#x27;10:00&#x27;),
     PT([4],&#x27;复充加赠已开启&#x27;,&#x27;再次充值可参加幸运大转盘，赢取加赠奖励。&#x27;,&#x27;复充加赠-Firebase&#x27;,&#x27;09:30&#x27;));
+  var x=PT([6],&#x27;本周充值返利 8% 已开启&#x27;,&#x27;本周充值返利提高到 8%，返利当天到账，11 月 17 日截止。&#x27;,&#x27;充值返利8%-Firebase&#x27;,&#x27;11:20&#x27;); x.show=&#x27;不给他们看&#x27;;
+  var y=PU(&#x27;(1050)daman&#x27;,&#x27;App 专享：今日登录送 ₹20&#x27;,&#x27;今天在 App 登录即送 ₹20，限今天领取。&#x27;,false,&#x27;App登录礼-极光&#x27;,&#x27;极光&#x27;,&#x27;全部会员&#x27;,&#x27;2026-11-11 11:10&#x27;,&#x27;发送成功&#x27;,&#x27;yunying01&#x27;,&#x27;2026-11-10 18:00&#x27;); y.dev=[&#x27;APP设备&#x27;];
+  PUSHES.splice(8,0,x,y);
 })();
 
 /* 自动触达：登录状态与触达时机、展示页面、接收对象、内容和次数。 */
@@ -2312,13 +2326,18 @@ var RULES=[
  ruleSeed(18,&#x27;进入大厅首充提醒&#x27;,&#x27;登录后进入大厅&#x27;,[&#x27;首页&#x27;],&#x27;首充弹窗&#x27;,&#x27;按标签&#x27;,[2],&#x27;每次都弹&#x27;,&#x27;已登录&#x27;,&#x27;还没充值的会员每次进入首页都提醒首充；充值后不再提醒&#x27;),
  ruleSeed(6,&#x27;回归会员登录提醒&#x27;,&#x27;登录后进入大厅&#x27;,[&#x27;首页&#x27;],&#x27;回归奖励&#x27;,&#x27;按标签&#x27;,[1],&#x27;每次都弹&#x27;,&#x27;已登录&#x27;,&#x27;回归会员登录后提醒领取回归奖励，能不能领以回归活动为准&#x27;),
  ruleSeed(16,&#x27;可领奖励优惠券提醒&#x27;,&#x27;登录后进入大厅&#x27;,[&#x27;首页&#x27;],&#x27;优惠券到账弹窗&#x27;,&#x27;按标签&#x27;,[3,9],&#x27;每天一次&#x27;,&#x27;已登录&#x27;,&#x27;会员有可领取的优惠券时提醒，每天一次；只提醒，不发券&#x27;),
+ ruleSeed(21,&#x27;下载App领奖提醒&#x27;,&#x27;登录后进入大厅&#x27;,[&#x27;首页&#x27;],&#x27;下载APP并充值&#x27;,&#x27;按标签&#x27;,[10],&#x27;每天一次&#x27;,&#x27;已登录&#x27;,&#x27;大户登录后提醒下载 App 并充值满 ₹500 领 ₹100，每天一次；能不能领以活动为准&#x27;),
+ ruleSeed(22,&#x27;回归充值再享福利&#x27;,&#x27;充值成功后&#x27;,[&#x27;首页&#x27;],&#x27;回归新充值奖励&#x27;,&#x27;按标签&#x27;,[1],&#x27;每次都弹&#x27;,&#x27;已登录&#x27;,&#x27;回归会员每次充值成功后提醒领再享福利，能不能领以回归活动为准&#x27;),
+ ruleSeed(23,&#x27;退出游戏开宝箱提醒&#x27;,&#x27;退出游戏回到大厅&#x27;,[&#x27;首页&#x27;],&#x27;宝箱&#x27;,&#x27;按标签&#x27;,[5],&#x27;每天一次&#x27;,&#x27;已登录&#x27;,&#x27;投注活跃会员退出游戏回到首页时提醒开宝箱，每天一次&#x27;),
+ ruleSeed(24,&#x27;新会员注册送礼&#x27;,&#x27;注册后进入大厅&#x27;,[&#x27;首页&#x27;],&#x27;注册彩金&#x27;,&#x27;按标签&#x27;,[2],&#x27;只弹一次&#x27;,&#x27;已登录&#x27;,&#x27;新注册会员第一次进入首页送 ₹20 注册彩金，只弹一次&#x27;),
+ ruleSeed(25,&#x27;多日未登录优惠券提醒&#x27;,&#x27;多日没来再登录&#x27;,[&#x27;首页&#x27;],&#x27;优惠券到账弹窗&#x27;,&#x27;按标签&#x27;,[3],&#x27;每天一次&#x27;,&#x27;已登录&#x27;,&#x27;7 天没来的余额不足会员再登录时，提醒 ₹50 充值优惠券已到账&#x27;),
  ruleSeed(17,&#x27;大额赢钱展示&#x27;,&#x27;大额赢钱跑马灯&#x27;,[&#x27;首页&#x27;,&#x27;游戏内&#x27;],&#x27;大额赢钱跑马灯&#x27;,&#x27;全部会员&#x27;,[],&#x27;每次都弹&#x27;,&#x27;不限&#x27;,&#x27;有会员赢到大额奖金时，在首页和游戏内滚动展示&#x27;)
 ];
 RULES.forEach(function(r,i){ r.prio=i+1; });
 var BIGWIN_RULE=RULES.filter(function(r){ return r.id===17; })[0];
 (function(){ var act=RULES.filter(function(r){ return r.id!==17; }).map(function(r,i){
   var p=P(309-i,r.on,r.name,&#x27;--&#x27;,&#x27;--&#x27;,times2freq(r.times),&#x27;不提示&#x27;,r.cu,r.ct.slice(0,16),r.mer);
-  p.ptype=&#x27;特定活动弹窗&#x27;; p.dlg=r.dlg; p.loginState=r.loginState; p.when=r.when; p.pages=r.pages.slice(); p.times=r.times; p.rid=r.id; if(p.times===&#x27;只弹一次&#x27;) p.nr=&#x27;--&#x27;; p.st=&#x27;&#x27;; p.et=&#x27;&#x27;;
+  p.ptype=&#x27;特定活动弹窗&#x27;; p.dlg=r.dlg; p.loginState=r.loginState; p.when=r.when; p.pages=r.pages.slice(); p.times=r.times; p.rid=r.id; if(p.times===&#x27;只弹一次&#x27;) p.nr=&#x27;--&#x27;; p.st=&#x27;&#x27;; p.et=&#x27;&#x27;; p.wn=r.when===&#x27;多日没来再登录&#x27;?&#x27;7&#x27;:&#x27;&#x27;;
   p.aud=r.aud===&#x27;按标签&#x27;?&#x27;tag&#x27;:&#x27;all&#x27;; p.tags=r.tags.slice(); p.excludeTags=(r.excludeTags||[]).slice(); p.matchMode=r.matchMode||&#x27;满足任一&#x27;;
   return p; });
   POPUPS=act.concat(POPUPS); })();
@@ -3394,7 +3413,7 @@ function mPop(){
       W(fi(&#x27;跳转类型&#x27;,rbs([&#x27;跳转内部页面&#x27;,&#x27;跳转外部链接&#x27;,&#x27;跳转游戏&#x27;,&#x27;跳转活动&#x27;,&#x27;无&#x27;],m.jt,&#x27;popJt&#x27;),{req:1})+popJtExtra(m)));
   a+=fi(&#x27;排序&#x27;,&#x27;&lt;input class=&quot;ipt&#x27;+(m.serr?&#x27; err&#x27;:&#x27;&#x27;)+&#x27;&quot; type=&quot;number&quot; data-m=&quot;s&quot; value=&quot;&#x27;+esc(m.s)+&#x27;&quot;&gt;&#x27;+(m.serr?&#x27;&lt;div class=&quot;ferr&quot;&gt;请填写排序&lt;/div&gt;&#x27;:&#x27;&#x27;)+&#x27;&lt;div class=&quot;fhint&quot;&gt;同一个页面有几个弹窗都能弹给这个会员时，按排序先后弹，数字大的先弹&lt;/div&gt;&#x27;,{req:1})+fi(&#x27;状态&#x27;,sw(m.on,&#x27;popOn&#x27;,&#x27;&#x27;),{req:1});
   var wnum=WHEN_NUM[m.when];
-  var b=fi(&#x27;触达时机&#x27;,&#x27;&lt;select class=&quot;ipt&quot; data-m=&quot;pwhen&quot;&gt;&#x27;+WHEN_GROUPS.map(function(g){ var ws=g[1].filter(function(w){ return whens.indexOf(w)&gt;=0; }); return ws.length?&#x27;&lt;optgroup label=&quot;&#x27;+g[0]+&#x27;&quot;&gt;&#x27;+opt(ws,m.when)+&#x27;&lt;/optgroup&gt;&#x27;:&#x27;&#x27;; }).join(&#x27;&#x27;)+&#x27;&lt;/select&gt;&#x27;+(wnum?&#x27;&lt;div style=&quot;margin-top:8px;display:flex;align-items:center;gap:6px;white-space:nowrap&quot;&gt;&#x27;+wnum[0]+&#x27;&lt;input class=&quot;ipt&#x27;+(m.wnerr?&#x27; err&#x27;:&#x27;&#x27;)+&#x27;&quot; type=&quot;number&quot; min=&quot;1&quot; data-m=&quot;wn&quot; value=&quot;&#x27;+esc(m.wn)+&#x27;&quot; style=&quot;width:90px&quot;&gt;&#x27;+wnum[1]+&#x27;&lt;/div&gt;&#x27;+(m.wnerr?&#x27;&lt;div class=&quot;ferr&quot;&gt;请填写&#x27;+wnum[1]+&#x27;数&lt;/div&gt;&#x27;:&#x27;&#x27;):&#x27;&#x27;),{req:1})+
+  var b=fi(&#x27;触达时机&#x27;,&#x27;&lt;select class=&quot;ipt&quot; data-m=&quot;pwhen&quot;&gt;&#x27;+WHEN_GROUPS.map(function(g){ var ws=g[1].filter(function(w){ return whens.indexOf(w)&gt;=0; }); return ws.length?&#x27;&lt;optgroup label=&quot;&#x27;+g[0]+&#x27;&quot;&gt;&#x27;+opt(ws,m.when)+&#x27;&lt;/optgroup&gt;&#x27;:&#x27;&#x27;; }).join(&#x27;&#x27;)+&#x27;&lt;/select&gt;&#x27;+(wnum?&#x27;&lt;div style=&quot;margin-top:8px;display:flex;align-items:center;gap:6px;white-space:nowrap&quot;&gt;&#x27;+wnum[0]+&#x27;&lt;input class=&quot;ipt&#x27;+(m.wnerr?&#x27; err&#x27;:&#x27;&#x27;)+&#x27;&quot; type=&quot;number&quot; min=&quot;1&quot; data-m=&quot;wn&quot; value=&quot;&#x27;+esc(m.wn)+&#x27;&quot; style=&quot;width:90px&quot;&gt;&#x27;+wnum[1]+&#x27;&lt;/div&gt;&#x27;+(m.wnerr?&#x27;&lt;div class=&quot;ferr&quot;&gt;请填写&#x27;+wnum[1]+&#x27;数&lt;/div&gt;&#x27;:&#x27;&#x27;):&#x27;&#x27;)+(popWhenEx(m)?&#x27;&lt;div class=&quot;fhint&quot; data-wnex&gt;&#x27;+popWhenEx(m)+&#x27;&lt;/div&gt;&#x27;:&#x27;&#x27;),{req:1})+
     fi(&#x27;展示页面&#x27;,pgCtl,{req:1})+
     (act?&#x27;&#x27;:W(fi(&#x27;生效时间&#x27;,&#x27;&lt;div style=&quot;display:flex;align-items:center;gap:12px;flex-wrap:wrap&quot;&gt;&#x27;+rr(&#x27;pvt&#x27;,[&#x27;长期有效&#x27;,&#x27;固定时间&#x27;],popVt(m),&#x27;popVt&#x27;)+(popVt(m)===&#x27;固定时间&#x27;?&#x27;&lt;div style=&quot;display:flex;align-items:center;gap:8px&quot;&gt;&lt;input class=&quot;ipt&#x27;+(m.sterr?&#x27; err&#x27;:&#x27;&#x27;)+&#x27;&quot; type=&quot;datetime-local&quot; data-m=&quot;st&quot; value=&quot;&#x27;+esc(m.st)+&#x27;&quot; style=&quot;width:200px&quot;&gt;&lt;span&gt;至&lt;/span&gt;&lt;input class=&quot;ipt&#x27;+(m.sterr===&#x27;请选择结束时间&#x27;?&#x27; err&#x27;:&#x27;&#x27;)+&#x27;&quot; type=&quot;datetime-local&quot; data-m=&quot;et&quot; value=&quot;&#x27;+esc(m.et)+&#x27;&quot; style=&quot;width:200px&quot;&gt;&lt;/div&gt;&#x27;:&#x27;&#x27;)+&#x27;&lt;/div&gt;&#x27;+(m.sterr?&#x27;&lt;div class=&quot;ferr&quot;&gt;&#x27;+esc(m.sterr)+&#x27;&lt;/div&gt;&#x27;:&#x27;&#x27;),{req:1})))+
     W(fi(&#x27;弹窗频率&#x27;,popFixedTimes(m)?&#x27;&lt;span&gt;&#x27;+esc(popFixedTimes(m))+&#x27;&lt;/span&gt;&#x27;:rr(&#x27;ptimes&#x27;,popTimesOpts(m),m.times,&#x27;popTimes&#x27;),{req:1}))+
@@ -3466,6 +3485,13 @@ function gsel(groups,ph,key){ var v=S.f[key]||&#x27;&#x27;; return &#x27;&lt;sel
 var WHEN_NUM={&#x27;多日没来再登录&#x27;:[&#x27;没来&#x27;,&#x27;天&#x27;,7],&#x27;连续输了几局&#x27;:[&#x27;连续输&#x27;,&#x27;局&#x27;,5],&#x27;连续玩满一段时间&#x27;:[&#x27;玩满&#x27;,&#x27;分钟&#x27;,60]};
 function popVt(m){ return m.vt||(m.st?&#x27;固定时间&#x27;:&#x27;长期有效&#x27;); }
 function putTime(p){ if(p.ptype===&#x27;特定活动弹窗&#x27;) return &#x27;--&#x27;; if(!p.st) return &#x27;长期有效&#x27;; var f=function(x){ return String(x).replace(&#x27;T&#x27;,&#x27; &#x27;); }; return f(p.st)+&#x27;&lt;div class=&quot;mu&quot;&gt;至 &#x27;+(p.et?f(p.et):&#x27;一直有效&#x27;)+&#x27;&lt;/div&gt;&#x27;; }
+/* 新增弹窗公告：触达时机下面那行举例，跟着时机和填的数字变；例子会员和前台演示用同一个 */
+function popWhenEx(m){
+  var num=WHEN_NUM[m.when], n=+m.wn&gt;0?+m.wn:(num?num[2]:0), who=&#x27;会员 1100053&#x27;, g=&#x27;WinGo 1分钟&#x27;;
+  var day=function(k){ var d=new Date(2026,10,11-k); return (&#x27;0&#x27;+(d.getMonth()+1)).slice(-2)+&#x27;-&#x27;+(&#x27;0&#x27;+d.getDate()).slice(-2); };
+  var t={&#x27;访客进入大厅&#x27;:&#x27;没登录的访客打开首页&#x27;,&#x27;注册后进入大厅&#x27;:&#x27;新会员注册成功，回到首页&#x27;,&#x27;登录后进入大厅&#x27;:who+&#x27; 登录成功，回到首页&#x27;,&#x27;多日没来再登录&#x27;:who+&#x27; 上次 &#x27;+day(n)+&#x27; 来，&#x27;+day(0)+&#x27; 登录，隔了 &#x27;+n+&#x27; 天，进首页&#x27;,&#x27;进入游戏&#x27;:who+&#x27; 点开 &#x27;+g+&#x27;，进游戏&#x27;,&#x27;退出游戏回到大厅&#x27;:who+&#x27; 从 &#x27;+g+&#x27; 退回首页&#x27;,&#x27;连续输了几局&#x27;:who+&#x27; 在 &#x27;+g+&#x27; 连输 &#x27;+n+&#x27; 局&#x27;,&#x27;连续玩满一段时间&#x27;:who+&#x27; 在 &#x27;+g+&#x27; 连续玩满 &#x27;+n+&#x27; 分钟&#x27;,&#x27;充值成功后&#x27;:who+&#x27; 充值 500 成功&#x27;}[m.when];
+  return t?&#x27;举例：&#x27;+esc(t)+&#x27;，就弹这个。&lt;a class=&quot;lk&quot; href=&quot;#front&quot; onclick=&quot;top.location.hash=\&#x27;front\&#x27;;return false&quot;&gt;去手机上看 ↗&lt;/a&gt;&#x27;:&#x27;&#x27;;
+}
 function whenText(p){ var n=WHEN_NUM[p.when]; return esc(p.when)+(n&amp;&amp;p.wn?&#x27;&lt;div class=&quot;mu&quot;&gt;&#x27;+n[0]+&#x27; &#x27;+esc(p.wn)+&#x27; &#x27;+n[1]+&#x27;&lt;/div&gt;&#x27;:&#x27;&#x27;)+(p.amt&amp;&amp;typeof scrAmtText===&#x27;function&#x27;?scrAmtText(p):&#x27;&#x27;); }
 var RULE_TIMES=[&#x27;只弹一次&#x27;,&#x27;每天一次&#x27;,&#x27;每周一次&#x27;,&#x27;每次都弹&#x27;];
 var RULE_FIXED_TIMES=[];
@@ -4545,7 +4571,7 @@ document.addEventListener(&#x27;input&#x27;,function(e){
   var el=e.target, m=S.m();
   if(el.dataset.q){ (S.msq||(S.msq={}))[el.dataset.q]=el.value; var ws=el.value.toLowerCase().split(/[\s,，]+/).filter(Boolean), dd=el.closest(&#x27;.dd&#x27;); [].forEach.call(dd.querySelectorAll(&#x27;.op,.tp-card&#x27;),function(op){ var tg=op.querySelector(&#x27;.tg&#x27;), s=(op.dataset.s||(tg?tg.textContent:op.textContent)).toLowerCase(); op.style.display=ws.every(function(w){return s.indexOf(w)&gt;=0;})?&#x27;&#x27;:&#x27;none&#x27;; }); msGh(dd); return; }
   if(el.dataset.f){ S.f[el.dataset.f]=el.value; if(el.dataset.f===&#x27;members.mer&#x27;||el.dataset.f===&#x27;wd_cur.mer&#x27;||el.dataset.f===&#x27;banner.mer&#x27;){ delete S.ms[el.dataset.f.split(&#x27;.&#x27;)[0]+&#x27;.tags&#x27;]; render(); return; } if(el.dataset.f===&#x27;members.tagMode&#x27;||el.dataset.f===&#x27;members.tagMatch&#x27;||/\.tt$/.test(el.dataset.f)) render(); return; }
-  if(el.dataset.m&amp;&amp;m){ m[el.dataset.m]=el.value; if(el.dataset.m===&#x27;color&#x27;) render(); else if(el.dataset.m===&#x27;name&#x27;){ if(m.kind===&#x27;tag&#x27;&amp;&amp;m.err&amp;&amp;el.value.trim()){ m.err=0; el.classList.remove(&#x27;err&#x27;); var fe=el.parentNode.querySelector(&#x27;.fbub&#x27;); if(fe) fe.remove(); } var pv=document.querySelector(&#x27;.colors .cprev&#x27;); if(pv) pv.innerHTML=chip({name:el.value||&#x27;标签名称&#x27;,color:m.color}); } return; }
+  if(el.dataset.m&amp;&amp;m){ m[el.dataset.m]=el.value; if(el.dataset.m===&#x27;color&#x27;) render(); else if(el.dataset.m===&#x27;wn&#x27;){ var wx=document.querySelector(&#x27;[data-wnex]&#x27;); if(wx) wx.innerHTML=popWhenEx(m); } else if(el.dataset.m===&#x27;name&#x27;){ if(m.kind===&#x27;tag&#x27;&amp;&amp;m.err&amp;&amp;el.value.trim()){ m.err=0; el.classList.remove(&#x27;err&#x27;); var fe=el.parentNode.querySelector(&#x27;.fbub&#x27;); if(fe) fe.remove(); } var pv=document.querySelector(&#x27;.colors .cprev&#x27;); if(pv) pv.innerHTML=chip({name:el.value||&#x27;标签名称&#x27;,color:m.color}); } return; }
   if(el.dataset.c&amp;&amp;m){ m.conds[+el.dataset.i][el.dataset.c]=el.value; var cpv=document.querySelector(&#x27;.mdl .cpv&#x27;); if(cpv) cpv.innerHTML=cpvHtml(m); if(clrCe(m,+el.dataset.i)){ var kc=el.dataset.c, ki=el.dataset.i, pos=el.selectionStart; render(); var ne=document.querySelector(&#x27;.mdl [data-c=&quot;&#x27;+kc+&#x27;&quot;][data-i=&quot;&#x27;+ki+&#x27;&quot;]&#x27;); if(ne){ ne.focus(); try{ ne.setSelectionRange(pos,pos); }catch(x){} } } }
 });
 document.addEventListener(&#x27;change&#x27;,function(e){
@@ -4595,18 +4621,21 @@ document.addEventListener(&#x27;mouseover&#x27;,function(e){
 if(PROTO){
   var protoSnap=function(){ return JSON.stringify({tags:TAGS,rules:popRules(),banners:BANNERS.map(function(b){ return b.aud===&#x27;tag&#x27;&amp;&amp;b.show===&#x27;不给他们看&#x27;?Object.assign({},b,{aud:&#x27;all&#x27;,ex:b.audTags}):b; }),popups:POPUPS.filter(function(p){ return p.ptype!==&#x27;特定活动弹窗&#x27;; }).map(function(p){ return p.aud===&#x27;tag&#x27;&amp;&amp;p.show===&#x27;不给他们看&#x27;?Object.assign({},p,{aud:&#x27;all&#x27;,ex:p.tags}):p; }),pushes:PUSHES.map(function(p){ return p.tags&amp;&amp;p.show===&#x27;不给他们看&#x27;?Object.assign({},p,{tags:null,recv:&#x27;全部会员&#x27;,ex:p.tags}):p; }),scrolls:SCROLLS.filter(function(r){ return scrOn(r)&amp;&amp;r[3]!==&#x27;大额赢钱跑马灯&#x27;&amp;&amp;(r.mer||&#x27;(1050)daman&#x27;)===&#x27;(1050)daman&#x27;; }).map(function(r,i){ return {id:9000000+i,mer:&#x27;(1050)daman&#x27;,title:r[1],content:r[2],when:r.when,pages:r.pages,aud:r.aud,tags:r.tags,show:r.show,st:r.st,et:r.et,ids:r.ids,wn:&#x27;&#x27;,loginState:&#x27;已登录&#x27;}; }),bigwin:(function(){ var r=SCROLLS.filter(function(x){ return x[3]===&#x27;大额赢钱跑马灯&#x27;&amp;&amp;(x.mer||&#x27;(1050)daman&#x27;)===&#x27;(1050)daman&#x27;; })[0]; return r?{title:r[1],content:r[2],amt:r.amt,cur:SCUR[&#x27;(1050)daman&#x27;]||&#x27;INR&#x27;,pages:r.pages,on:scrOn(r)}:null; })(),acts:ACTS,tagmap:TAGMAP,taglog:TAGLOG}); };
   var pch=(&#x27;BroadcastChannel&#x27; in window)?new BroadcastChannel(&#x27;proto-member-tags&#x27;):null;
+  /* 同一个方案页里的前后台对上同一个房间号，别的标签页里开着的旧后台发来的不收 */
+  var PROOM=(function(){ try{ return parent!==window?(parent.__protoRoom||(parent.__protoRoom=String(Math.random()).slice(2))):&#x27;&#x27;; }catch(e){ return &#x27;&#x27;; } })();
   var protoFirst=true, renderBase=render;
   render=function(){
     renderBase();
     var s=protoSnap(); if(s===PLAST) return; PLAST=s;
-    var d=JSON.parse(s); d.type=&#x27;proto-b&#x27;; d.first=protoFirst; protoFirst=false;
+    var d=JSON.parse(s); d.type=&#x27;proto-b&#x27;; d.room=PROOM; d.first=protoFirst; protoFirst=false;
     if(pch) pch.postMessage(d);
   };
   var BASEMAP=JSON.parse(JSON.stringify(TAGMAP)); /* 会员列表原有会员的系统标签以条件为准，前台演示只同步手工标签 */
   function isSysT(t){ var g=tagById(+t); return g&amp;&amp;g.type===&#x27;系统标签&#x27;; }
   if(pch) pch.onmessage=function(e){
     var d=e.data; if(!d) return;
-    if(d.type===&#x27;proto-hello&#x27;){ var h=JSON.parse(protoSnap()); h.type=&#x27;proto-b&#x27;; h.first=true; protoFirst=false; pch.postMessage(h); return; }
+    if(PROOM&amp;&amp;d.room!==PROOM) return;
+    if(d.type===&#x27;proto-hello&#x27;){ var h=JSON.parse(protoSnap()); h.type=&#x27;proto-b&#x27;; h.room=PROOM; h.first=true; protoFirst=false; pch.postMessage(h); return; }
     if(d.type===&#x27;proto-goto&#x27;){ S.tab.msg=(!d.tab||d.tab===&#x27;自动触达&#x27;)?&#x27;弹窗公告&#x27;:d.tab; go(d.page||&#x27;msg&#x27;); return; }
     if(d.type===&#x27;proto-reach&#x27;){
       /* 会员端真看到 / 点了 / 收到才记；同一会员同一内容同一结果当天只记一次 */
@@ -5932,7 +5961,7 @@ html,body{height:100%;margin:0;background:#f5f6f8;color:#8f959e;font:13px/1.5 -a
 &lt;body&gt;
 &lt;!-- 会员端（电脑版 / 手机版）和右栏「时间、地点、人物、事件」由 5180 的 console/scene.ts 画出来；人物和触达规则跟「后台 demo」页签实时同步（BroadcastChannel），后台数据没到之前用脚本里写死的一份（旧的 console/embed.ts 保留不用） --&gt;
 &lt;div id=&quot;prWait&quot;&gt;会员端（5180）没有启动&lt;/div&gt;
-&lt;script type=&quot;module&quot; src=&quot;c/scene.js?v=1210165627&quot;&gt;&lt;/script&gt;
+&lt;script type=&quot;module&quot; src=&quot;c/scene.js?v=1214095605&quot;&gt;&lt;/script&gt;
 &lt;/body&gt;
 &lt;/html&gt;
 "></iframe>
